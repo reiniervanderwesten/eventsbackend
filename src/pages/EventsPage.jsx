@@ -16,7 +16,7 @@ export const loader=async()=>{
 };
 
 export const EventsPage = () => {
-  const { events}= useLoaderData();
+  const { events}= useLoaderData();  
   const [searchField, setSearchField]=useState('');
   const [searchTitle, setSearchTitle]=useState('');
   const navigate=useNavigate();

@@ -143,7 +143,7 @@ export const EventPage = () => {
           <Input variant={'outline'} type='text'  defaultValue={title} w={250} value={titel} onChange={e=>setTitel(e.target.value)}  m={2}></Input>
           <Input variant={'outline'} type="text" placeholder={'description'} w={250} value={beschrijving} onChange={e=>setBeschrijving(e.target.value)}  m={2}></Input>
           <Input variant={'outline'} type="url" placeholder={'link to image'} w={250} value={afbeelding} onChange={e=>setAfbeelding(e.target.value)}  m={2}></Input>
-          
+          cd
           
           <FormControl>
 
